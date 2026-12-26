@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="152" viewBox="0 0 600 152" role="img" aria-labelledby="title">
+<title id="title">SQLite Atlas · The demo compares a table, an index and a view</title>
+<defs><clipPath id="frame"><rect width="600" height="152" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="600" height="152" fill="#ebe3fa"/>
+<text x="28" y="78" fill="#45336c" font-size="44" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="start" letter-spacing="-2">3 changes</text>
+<text x="30" y="115" fill="#45336c" font-size="21" font-family="ui-monospace, Consolas, monospace" font-weight="normal" text-anchor="start" letter-spacing="1">SQLITE DIFF</text>
+<rect x="326" y="14" width="222" height="36" rx="8" fill="#c5b5ea" opacity="1"/>
+<text x="341" y="40" fill="#45336c" font-size="23" font-family="ui-monospace, Consolas, monospace" font-weight="bold" text-anchor="start" letter-spacing="0.7">+ INDEX</text>
+<rect x="476" y="29" width="50" height="6" rx="3" fill="#45336c" opacity="0.5"/>
+<rect x="302" y="58" width="222" height="36" rx="8" fill="#d4c7ee" opacity="1"/>
+<text x="317" y="84" fill="#45336c" font-size="23" font-family="ui-monospace, Consolas, monospace" font-weight="bold" text-anchor="start" letter-spacing="0.7">~ TABLE</text>
+<rect x="452" y="73" width="44" height="6" rx="3" fill="#45336c" opacity="0.5"/>
+<rect x="347" y="102" width="222" height="36" rx="8" fill="#c5b5ea" opacity="1"/>
+<text x="362" y="128" fill="#45336c" font-size="23" font-family="ui-monospace, Consolas, monospace" font-weight="bold" text-anchor="start" letter-spacing="0.7">+ VIEW</text>
+<rect x="497" y="117" width="38" height="6" rx="3" fill="#45336c" opacity="0.5"/>
+
+</g>
+</svg>

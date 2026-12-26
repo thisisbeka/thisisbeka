@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="152" viewBox="0 0 600 152" role="img" aria-labelledby="title">
+<title id="title">Timezone Ribbon · 11 UTC fits working hours in London, Moscow and Almaty on 12 January 2026</title>
+<defs><clipPath id="frame"><rect width="600" height="152" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="600" height="152" fill="#e4efcf"/>
+<text x="28" y="78" fill="#234535" font-size="38" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="start" letter-spacing="-2">11:00 UTC</text>
+<text x="30" y="115" fill="#234535" font-size="21" font-family="ui-monospace, Consolas, monospace" font-weight="normal" text-anchor="start" letter-spacing="1">12 JAN 2026</text>
+<text x="230" y="47" fill="#234535" font-size="21" font-family="ui-monospace, Consolas, monospace" font-weight="bold" text-anchor="start" letter-spacing="0">LON</text>
+<rect x="283" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="298.5" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="314" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="329.5" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="345" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="360.5" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="376" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="391.5" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="407" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="422.5" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="438" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="453.5" y="26" width="12.5" height="26" rx="3" fill="#ff8239" opacity="1"/>
+<rect x="469" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="484.5" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="500" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="515.5" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="531" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="546.5" y="26" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="562" y="26" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<text x="230" y="85" fill="#234535" font-size="21" font-family="ui-monospace, Consolas, monospace" font-weight="bold" text-anchor="start" letter-spacing="0">MOW</text>
+<rect x="283" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="298.5" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="314" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="329.5" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="345" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="360.5" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="376" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="391.5" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="407" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="422.5" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="438" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="453.5" y="64" width="12.5" height="26" rx="3" fill="#ff8239" opacity="1"/>
+<rect x="469" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="484.5" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="500" y="64" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="515.5" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="531" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="546.5" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="562" y="64" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<text x="230" y="123" fill="#234535" font-size="21" font-family="ui-monospace, Consolas, monospace" font-weight="bold" text-anchor="start" letter-spacing="0">ALA</text>
+<rect x="283" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="298.5" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="314" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="329.5" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="345" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="360.5" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="376" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="391.5" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="407" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="422.5" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="438" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="453.5" y="102" width="12.5" height="26" rx="3" fill="#ff8239" opacity="1"/>
+<rect x="469" y="102" width="12.5" height="26" rx="3" fill="#34704f" opacity="1"/>
+<rect x="484.5" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="500" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="515.5" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="531" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="546.5" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+<rect x="562" y="102" width="12.5" height="26" rx="3" fill="#c4d6b5" opacity="1"/>
+
+</g>
+</svg>
